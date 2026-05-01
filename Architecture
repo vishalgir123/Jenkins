@@ -1,0 +1,32 @@
+Master Slave Architecture
+1. Jenkins Controller
+
+    Central Brain: Acts as the management hub for the entire Jenkins environment.
+    Orchestration: Schedules build jobs and assigns tasks to agents.
+    Lifecycle Management: Handles plugin loading, configuration, and monitoring the health of the system.
+
+2. Jenkins Agent
+
+    The "Worker": A machine or container that executes the actual tasks (building, testing, etc.) assigned by the controller.
+    Permanent Agents: Dedicated, always-on machines reserved for specific workloads.
+    Ephemeral Agents: Temporary resources (like Docker containers) that spin up for a job and disappear once finished.
+
+3. Jenkins Node
+
+    Execution Environment: A generic term for any system (Controller or Agent) capable of running Jenkins jobs.
+    Health Monitoring: Jenkins monitors nodes and will take them offline if they fall below performance or disk space thresholds.
+
+4. Jenkins Job
+
+    Unit of Work: A single automated task, such as a script execution or a project build.
+    Efficiency: Automates repetitive manual steps to reduce human error and speed up the development cycle.
+
+5. Jenkins Plugins
+
+    Extensibility: Over 2,000 community-contributed tools that expand Jenkins' core functionality.
+    Integration: Connects Jenkins to external tools like GitHub, Slack, Docker, and various cloud providers.
+
+6. Jenkins Pipeline
+
+    Workflow as Code: A suite of plugins that lets you define the entire CI/CD process via a script (Jenkinsfile).
+    End-to-End Automation: Automatically chains together the building, testing, and delivery phases into one continuous flow.
