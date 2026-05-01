@@ -1,0 +1,10 @@
+What is Jenkins?
+Last Updated : 30 Apr, 2026
+
+Jenkins is an open-source tool that automates various stages of the software development lifecycle. It supports building, testing, and deploying applications across multiple environments, making it a critical component in CI/CD pipelines.
+
+    Automation: Automates repetitive tasks such as builds, tests, and deployments.
+    Extensibility: Over 1,800+ plugins to integrate with various tools like Docker, Kubernetes, Selenium, and Git.
+    Technology Agnostic: Supports multiple programming languages and tech stacks, including Java, Python, JavaScript, and more.
+    Ease of Setup: Provides a user-friendly web-based GUI for configuration.
+    Master-Slave Architecture: Enables distributed builds for improved performance and scalability.
