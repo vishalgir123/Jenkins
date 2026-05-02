@@ -1,0 +1,7 @@
+CI/CD in Jenkins
+
+Jenkins plays a pivotal role in CI/CD pipelines by enabling teams to automate and streamline the entire software delivery process.
+
+    Continuous Integration: Merges code changes frequently and triggers automated builds and tests.
+    Continuous Delivery: Keeps the code in a deployable state with manual approval for production deployment.
+    Continuous Deployment: Fully automates deployment to production upon successful test completion.
