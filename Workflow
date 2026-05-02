@@ -1,0 +1,38 @@
+Jenkins Workflow
+
+Jenkins automates the entire CI/CD process through pipelines, which are structured as a series of stages.
+Jenkins workflow
+Jenkins workflow
+
+    Code Commit: Developers push changes to a version control system like Git.
+    Build: Jenkins compiles the code and generates artifacts.
+    Testing: Executes automated tests (unit, integration, or system tests).
+    Deployment: Deploys the tested build to staging or production environments.
+    Quality Gates: Verifies code quality at each stage to ensure standards are met.
+
+Key Features of Jenkins
+1. Pipelines
+
+    Automate CI/CD workflows with declarative or scripted pipelines.
+    Ensure smooth transitions from code commit to production deployment.
+
+2. Plugin Support
+
+    Plugins for source control (Git), build tools (Maven), and cloud integrations (AWS, Docker, Kubernetes).
+
+3. Cross-Platform Compatibility
+
+    Works across operating systems (Linux, Windows, macOS).
+    Supports integration with cloud-based services.
+
+4. Master-Slave Setup
+
+    Ensures distributed execution for improved performance.
+
+5. Support for Multiple Languages
+
+    Compatible with Java, Python, Node.js, and more.
+
+6. Scalability
+
+    Efficient for both small projects and enterprise-level applications.
